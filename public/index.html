@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>idz_1</title>
+  </head>
+  <body>
+    <h3>Перелік палат, у яких чергує обрана медсестра</h3>
+    <form action="/task1" method="get">
+      <label for="choice">Виберіть медсестру:</label>
+      <select name="surname" id="surname"></select>
+      <input type="submit" value="Відправити" />
+    </form>
+
+    <h3>Медсестри обраного відділення</h3>
+
+    <form action="/task2" method="get">
+      <label for="choice">Виберіть відділення:</label>
+      <select name="department" id="department"></select>
+      <input type="submit" value="Відправити" />
+    </form>
+
+    <h3>Чергування у зазначену зміну</h3>
+    <form action="/task3" method="get">
+      <label for="choice">Виберіть зміну:</label>
+      <select name="shift" id="shift"></select>
+      <input type="submit" value="Відправити" />
+    </form>
+
+    <script src="script.js"></script>
+  </body>
+</html>
